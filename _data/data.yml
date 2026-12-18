@@ -5,12 +5,11 @@ sidebar:
 
 
   name: Vivek Ragupathy
-  tagline: Staff DevOps | SRE | Kubernetes | CI/CD | Cloud | Kubestronaut
+  tagline: Staff DevOps Engineer @ Poshmark | Golden Kubestronaut (CNCF) | Platform Engineering · SRE · Kubernetes · GitOps · AWS
   avatar: profile.jpg
 
 
   email: vivekragupathy@outlook.com
-  phone: (510) 557-7748
   timezone: America/Los_Angeles
   citizenship: India
   website: https://www.linkedin.com/in/vivekragupathy
@@ -38,70 +37,120 @@ sidebar:
 career-profile:
   title: Career Profile
   summary: |
-    Staff DevOps/SRE Engineer with 12+ years of experience designing and operating cloud-native
-    infrastructure at scale. Recognized as Kubestronaut — one of a select group globally to have
-    passed all five CNCF Kubernetes certifications. Holds 19+ industry certifications spanning
-    Kubernetes security, GitOps, service mesh, observability, and platform engineering.
-    Specializes in Kubernetes, CI/CD pipelines, AWS, and site reliability engineering across
-    cloud and on-premise environments.
+    I build the platforms that let engineering teams ship fast without breaking production.
+
+    I'm a Staff DevOps Engineer at Poshmark, where I've worked across SRE and DevOps roles running
+    the cloud infrastructure behind a large-scale online marketplace. My work sits where reliability,
+    automation and developer experience meet: Kubernetes platforms on AWS, GitOps-driven delivery,
+    observability, and policy-as-code guardrails.
+
+    **What I focus on**
+
+    - **Platform engineering:** internal developer platforms, golden paths and self-service infrastructure
+    - **Reliability:** SLOs, incident response, capacity planning and cost efficiency
+    - **Delivery:** CI/CD and GitOps with Argo CD, Terraform and Helm
+    - **Observability and security:** Prometheus, OpenTelemetry, Cilium, Istio and Kyverno
+
+    **How I work**
+
+    - Automate repetitive operational work so engineers can focus on product
+    - Treat reliability as a feature, with clear SLOs, blameless postmortems and steady improvement
+    - Build guardrails, not gates: secure, compliant defaults that don't slow teams down
+
+    I'm a CNCF **Golden Kubestronaut**, one of a few hundred engineers worldwide holding every CNCF
+    certification, plus LFCS and AWS SysOps.
 
 experiences:
   title: Experiences
   info:
   - role: Staff DevOps Engineer
     time: May 2025 – Present
-    company: Poshmark Inc.
+    company: Poshmark Inc. · Redwood City, CA
     details: |
-      - Leading infrastructure reliability, cloud architecture, and platform engineering initiatives.
-      - Driving improvements to software delivery pipelines, application availability, and system automation.
-      - Key Technologies: AWS, Kubernetes, Docker, Terraform, Jenkins, Ansible, ArgoCD, Datadog, Prometheus, ELK Stack, Python
+      Lead platform and reliability engineering for Poshmark's cloud-native infrastructure on AWS.
+      - Set the technical direction for Kubernetes platform, CI/CD and GitOps practices.
+      - Drive platform engineering work that improves developer experience and self-service.
+      - Define reliability standards across engineering teams, including SLOs, on-call practices and incident reviews.
+      - Strengthen security and compliance through policy-as-code and secure-by-default configurations.
+      - Mentor SRE and DevOps engineers and work closely with engineering leadership.
+      - Key Technologies: AWS, Kubernetes, Helm, Terraform, Argo CD, OpenTelemetry, Prometheus, Datadog, Kyverno, Python
 
   - role: Senior Site Reliability Engineer (Contract)
     time: Feb 2025 – May 2025
     company: Poshmark Inc.
     details: |
-      - Served as Senior SRE driving improvements to software delivery pipelines and application availability.
-      - Key Technologies: AWS, Kubernetes, Docker, Terraform, Python
+      - Supported the reliability and operations of production infrastructure, focusing on Kubernetes, AWS and incident response.
+      - Key Technologies: AWS, Kubernetes, Helm, Terraform, OpenTelemetry, Python
 
-  - role: Lead Software Engineer - DevOps & Site Reliability
-    time: Oct 2021 – Dec 2024
-    company: Poshmark Inc.
+  - role: Lead Software Engineer, Site Reliability
+    time: Jul 2023 – Dec 2024
+    company: Poshmark Inc. · Chennai, India
     details: |
+      - Led the site reliability team responsible for production availability and performance.
+      - Drove infrastructure automation and modernization with Terraform, Kubernetes and Python.
+      - Improved monitoring, alerting and observability to speed up incident detection and resolution.
+      - Partnered with development teams to make services more resilient and deployments safer.
       - Improved system reliability with automated failover solutions, reducing downtime by 20%.
-      - Built and managed CI/CD pipelines with Jenkins, ArgoCD, and Ansible, enhancing deployment frequency by 15%.
-      - Spearheaded Kubernetes (EKS) migration to improve scalability and deployment workflows by 25%.
-      - Implemented Terraform for infrastructure codification, reducing manual errors by 30%.
-      - Utilized Datadog, Prometheus, and Grafana for proactive monitoring, improving incident response times.
+      - Spearheaded the Kubernetes (EKS) migration, improving scalability and deployment workflows by 25%.
       - Key Technologies: AWS, Kubernetes, Docker, Terraform, Jenkins, Ansible, ArgoCD, Datadog, Prometheus, ELK Stack, Teleport, Python
 
-  - role: Middleware & DevOps Engineer (Specialist Officer)
-    time: Sep 2019 – Sep 2021
-    company: Indian Bank
+  - role: Senior Site Reliability Engineer
+    time: Oct 2021 – Jun 2023
+    company: Poshmark Inc. · Chennai, India
     details: |
+      - Managed and scaled Kubernetes and AWS infrastructure for production services.
+      - Automated operational tasks with Python and infrastructure-as-code, reducing manual work.
+      - Took part in on-call rotations, incident response and root-cause analysis.
+      - Built and managed CI/CD pipelines with Jenkins, ArgoCD and Ansible, increasing deployment frequency by 15%.
+      - Implemented Terraform for infrastructure codification, reducing manual errors by 30%.
+      - Key Technologies: AWS, Kubernetes, Docker, Terraform, Jenkins, Ansible, ArgoCD, Datadog, Prometheus, Grafana, Python
+
+  - role: Senior Manager – Specialist Officer (Middleware & DevOps)
+    time: Sep 2019 – Sep 2021
+    company: Indian Bank · Chennai, India
+    details: |
+      - Worked on the bank's IT infrastructure and operations, supporting critical banking systems with a focus on stability, security and compliance.
       - Architected IT infrastructure solutions for mission-critical applications, achieving 99.9% uptime.
       - Introduced DevOps practices with Ansible and Jenkins, reducing deployment time by 40%.
-      - Enhanced application performance through resource optimization and proactive monitoring with Prometheus.
-      - Key Technologies: Kubernetes, Jenkins, Ansible, Scripting, Monitoring
+      - Key Technologies: Kubernetes, Jenkins, Ansible, Prometheus, Python
 
-  - role: DevOps Engineer
-    time: Sep 2015 – May 2019
-    company: DXC Technology (Kaiser Permanente Project)
+  - role: Senior DevOps Engineer
+    time: May 2019 – Sep 2019
+    company: Poshmark Inc. · Chennai, India
     details: |
-      - Led an offshore DevOps team for Kaiser Permanente, implementing IaC solutions to ensure consistent infrastructure environments.
-      - Integrated DevOps practices to streamline development workflows and improve release cycles using Git and Jenkins.
+      - Built and maintained CI/CD pipelines and AWS infrastructure for application deployments.
+      - Key Technologies: AWS, Docker, Jenkins
+
+  - role: Middleware Administrator / DevOps Engineer
+    time: Sep 2015 – Apr 2019
+    company: DXC Technology (Kaiser Permanente Project) · Chennai, India
+    details: |
+      - Administered and supported enterprise middleware platforms, covering deployments, performance tuning and production support.
+      - Led an offshore DevOps team for Kaiser Permanente, implementing IaC for consistent infrastructure environments.
       - Key Technologies: Linux, Jenkins, Nexus, Terraform, Ansible, Splunk, Python, Bash
 
-  - role: Software Engineer
+  - role: Software Engineer / Associate Software Engineer
     time: Jan 2013 – Aug 2015
     company: Birlasoft India Ltd. (GE Capital Project)
     details: |
-      - Optimized middleware systems, ensuring reliable application performance across Linux environments.
-      - Performed Middleware administration tasks for web and application servers, reducing operational downtime by 15%.
+      - Performed middleware administration for web and application servers across Linux environments, reducing operational downtime by 15%.
       - Key Technologies: Linux, WebSphere, WebLogic, Apache, Python, Shell Scripting
+
+  - role: UI Developer | Application Deployment Engineer
+    time: Jan 2012 – Jan 2013
+    company: Digicliff Solutions Pvt. Ltd. · Chennai, India
+    details: |
+      - UI development and application deployments.
 
 certifications:
   title: Certifications
   list:
+  - name: Golden Kubestronaut (Jul 2026)
+    organization: CNCF / The Linux Foundation
+  - name: CNPE - Certified Cloud Native Platform Engineer
+    organization: CNCF / The Linux Foundation
+  - name: CNPA - Certified Cloud Native Platform Engineering Associate
+    organization: CNCF / The Linux Foundation
   - name: CKA - Certified Kubernetes Administrator
     organization: CNCF
   - name: CKS - Certified Kubernetes Security Specialist
@@ -160,4 +209,8 @@ skills:
   - name: Service Mesh (Istio, Cilium)
     level: Advanced
   - name: eBPF & Network Security
+    level: Advanced
+  - name: Platform Engineering (Backstage, IDPs, Helm)
+    level: Advanced
+  - name: Observability & Policy (OpenTelemetry, Kyverno)
     level: Advanced
